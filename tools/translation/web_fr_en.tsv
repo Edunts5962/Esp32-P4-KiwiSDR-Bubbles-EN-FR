@@ -1,0 +1,389 @@
+# bandes	# bands
+# kHz sous la fréquence annoncée	# kHz below the published frequency
+(OpenWebRX : la bande change aussi pour les autres auditeurs)	(OpenWebRX: the band also changes for the other listeners)
+(changement de bande)	(band change)
+(dossier traducteur du projet). Le navigateur demande ensuite d'ouvrir « KiwiTraducteur » : coche « toujours autoriser ».	(translator folder of the project). The browser then asks to open “KiwiTraducteur”: tick “always allow”.
+(s'ouvre dans un tableur).	(opens in a spreadsheet).
+(sans RDS)	(no RDS)
+(sans nom)	(no name)
+(tri des récepteurs par distance)	(receivers sorted by distance)
+/#… (re-cliquer = plus vite, ici = arrêt)	/#… (click again = faster, here = stop)
+: ce récepteur ne le capte pas	: this receiver does not cover it
+: récepteur le plus proche…	: nearest receiver…
+AM synchrone (KiwiSDR)	Synchronous AM (KiwiSDR)
+AM synchrone (KiwiSDR) — une seule bande évite un brouilleur collé d'un côté	Synchronous AM (KiwiSDR) — a single sideband avoids an interferer stuck on one side
+Actualiser	Refresh
+Adresse	Address
+Aigus	Treble
+Ajouter	Add
+Ajouter un récepteur perso	Add a personal receiver
+Ajouté	Added
+Ajouté aux favoris	Added to favourites
+Aller	Go
+Ambre	Amber
+Ampli actif bas	Amplifier active low
+Anglais	English
+Annuaire libre radio-browser.info · formats MP# et AAC (pas HLS) · ★ = favori, aussi sur l'écran de la carte (Menu › Radio FM › Webradios).	Free directory radio-browser.info · MP# and AAC formats (no HLS) · ★ = favourite, also on the board screen (Menu › FM radio › Web radios).
+Anti-parasites (KiwiSDR)	Noise blanker (KiwiSDR)
+Anti-sifflement	Notch (anti-whistle)
+Arrêt	Off
+Arrêter le scan	Stop the scan
+Attente de la liste des bandes…	Waiting for the band list…
+Aucun canal ne correspond.	No matching channel.
+Aucun favori	No favourites
+Aucun favori : touche ★ sur la radio.	No favourites: tap ★ on the radio.
+Aucun récepteur	No receiver
+Aucun récepteur ne correspond à «	No receiver matches “
+Aucun récepteur ne correspond.	No matching receiver.
+Aucun serveur FM	No FM server
+Aucun serveur FM : choisis-en un dans la liste	No FM server: pick one from the list
+Aucun serveur.	No server.
+Aucune session sur la carte SD.	No session on the SD card.
+Aucune station (cherche un nom, un pays ou un genre)	No station (search for a name, a country or a genre)
+Aucune station ne correspond. Essaie la recherche EiBi ci-dessous.	No matching station. Try the EiBi search below.
+Aucune suggestion.	No suggestion.
+Audio compressé	Compressed audio
+Autoscan : re-cliquer sur le même bouton = plus vite (vitesses # à #), le texte orange = arrêt. Le tuner est partagé : les autres auditeurs entendent aussi le scan.	Autoscan: click the same button again = faster (speeds # to #), the orange text = stop. The tuner is shared: other listeners also hear the scan.
+Autoscan vers le bas	Autoscan down
+Autoscan vers le haut	Autoscan up
+Autres	Others
+Bande	Band
+Bande basse	Lower sideband
+Bande du récepteur	Receiver band
+Bande haute	Upper sideband
+Bande passante	Bandwidth
+Bande passante d'origine pour ce mode	Default bandwidth for this mode
+Bandes	Bands
+Bandes passantes d'origine	Default bandwidths
+Calage	Lock
+Canaux VHF/UHF	VHF/UHF channels
+Carte ESP#-P# : la table de partitions imposée n'a qu'un emplacement de programme, la mise à jour par le WiFi est donc impossible. Mets la carte à jour par le câble USB (Arduino IDE, voir CONFIG_ARDUINO_IDE.txt). Réglages, favoris et WiFi sont conservés.	ESP#-P# board: the required partition table has only one program slot, so updating over WiFi is impossible. Update the board over the USB cable (Arduino IDE, see CONFIG_ARDUINO_IDE.txt). Settings, favourites and WiFi are kept.
+Carte SD	SD card
+Ce fichier n'est pas une sauvegarde de la carte.	This file is not a backup of the board.
+Ce qu'il y a de plus intéressant à écouter maintenant. Sans mesure, c'est une estimation : elle part de l'heure, de la saison et de la position du récepteur (les bandes basses portent loin la nuit, les bandes hautes le jour). Les indices du jour (flux solaire et Kp de la NOAA), quand la carte a pu les lire, sont affichés et pris en compte. « Mesurer » compte les signaux réellement présents : sur un KiwiSDR, le waterfall visite chaque bande pendant # à # secondes (le son continue) ; sur un récepteur OpenWebRX, seule la bande en cours est mesurée. Touche une ligne pour l'écouter : si le récepteur en cours ne la capte pas, la carte se connecte au récepteur adapté le plus proche.	The most interesting things to hear right now. Without a measurement this is an estimate based on the time, the season and the receiver position (low bands carry far at night, high bands by day). Today's indices (NOAA solar flux and Kp), when the board could read them, are shown and taken into account. “Measure” counts the signals really present: on a KiwiSDR the waterfall visits each band for # to # seconds (audio keeps playing); on an OpenWebRX receiver only the current band is measured. Tap a line to listen: if the current receiver does not cover it, the board connects to the nearest suitable receiver.
+Ce récepteur est plein	This receiver is full
+Ce récepteur réserve le waterfall aux canaux # à	This receiver keeps the waterfall for channels # to
+Ces tuners FM sont partagés : changer la fréquence la change pour tous les auditeurs. Sur un serveur verrouillé 🔒, on peut seulement écouter.	These FM tuners are shared: changing the frequency changes it for every listener. On a locked server 🔒 you can only listen.
+Chargement de la liste…	Loading the list…
+Chercher	Search
+Chinois	Chinese
+Choisis d'abord le fichier	Choose the file first
+Choisis d'abord le fichier de sauvegarde	Choose the backup file first
+Client KiwiSDR	KiwiSDR client
+Cliquer pour saisir	Click to type
+Code du pays : FR, BE, CH, CA…	Country code: FR, BE, CH, CA…
+Communauté	Community
+Connecté	Connected
+Connexion à	Connecting to
+Connexion…	Connecting…
+Copie demandée	Screenshot requested
+Copies d'écran de la carte (JPEG # × #)	Board screenshots (JPEG # × #)
+Notes de version	Release notes
+Couper le WiFi de la carte # s ? (la page web sera coupée aussi)	Cut the board WiFi for # s? (this web page will be cut too)
+Coupures du son	Audio dropouts
+Dernier démarrage	Last start
+Dernière copie	Last screenshot
+Douce	Soft
+Décodage dans	Decoding in
+Décodeurs	Decoders
+Effacer	Clear
+Effacer / Nouvelle	Clear / New
+EiBi (en ondes)	EiBi (on air)
+En marche depuis	Running for
+Enregistrer	Save
+Enregistrer et redémarrer ?	Save and restart?
+Enregistrer le locator	Save the locator
+Enregistrer à la voix	Voice-activated recording
+Envoi	Sending
+Faible	Low
+Favori	Favourite
+Favoris	Favourites
+Formater	Format
+Formater la carte SD en FAT# ? Tout son contenu sera effacé.	Format the SD card as FAT#? All its content will be erased.
+Fort	High
+Forte	Strong
+Français	French
+Fréquence en MHz	Frequency in MHz
+Fréquence en kHz	Frequency in kHz
+Fréquence réglée	Frequency set
+Fréquences communes (détresse, marine, radioamateurs, PMR#) et aérodromes à moins de # km du récepteur, du plus proche au plus lointain. Point vert : dans la bande en cours. Point bleu : dans une autre bande du récepteur (la carte change de bande toute seule). Point gris : ce récepteur ne le capte pas. Le scan passe en revue les canaux de la bande en cours et s'arrête sur celui qui parle. Écoute tolérée : ne rien enregistrer ni divulguer.	Common frequencies (distress, marine, amateur radio, PMR#) and airfields less than # km from the receiver, nearest first. Green dot: in the current band. Blue dot: in another band of the receiver (the board changes band by itself). Grey dot: this receiver does not cover it. The scan goes through the channels of the current band and stops on the one that is talking. Listening is tolerated: do not record or disclose anything.
+Gain du son KiwiSDR (si le son est trop faible)	KiwiSDR audio gain (if the sound is too weak)
+Galerie (port #) injoignable.	Gallery (port #) unreachable.
+Genre (jazz…)	Genre (jazz…)
+Graves	Bass
+Gris	Grey
+Haut	High
+Bas	Low
+Heure inconnue (attente de l'heure Internet)	Time unknown (waiting for Internet time)
+Hors ligne	Offline
+Installer	Install
+Inverser	Invert
+Journal d'écoute	Listening log
+Ko interne	KB internal
+Ko) ? Le son s'arrête pendant la mise à jour.	KB)? Audio stops during the update.
+L'écran de la carte suit cette page	The board screen follows this page
+Lancer l'étalonnage du tactile sur l'écran de la carte ?	Start the touch calibration on the board screen?
+Le fichier contient les réglages, les favoris, les récepteurs personnels, la position et les mémoires de bandes. Il ne contient pas le WiFi ni son mot de passe. Restaurer remplace les réglages actuels, puis la carte redémarre.	The file holds the settings, favourites, personal receivers, position and band memories. It does not hold the WiFi or its password. Restore replaces the current settings, then the board restarts.
+Le traducteur tourne sur ton PC (programme Python). Il écoute la radio que la carte reçoit, reconnaît la langue parlée et affiche la traduction en français dans sa fenêtre et ici.	The translator runs on your PC (Python program). It listens to the radio the board receives, recognises the spoken language and shows the French translation in its window and here.
+Lent	Slow
+Les # récepteurs les plus proches de chaque type. La position se règle dans l'onglet Réglages (par Internet, par nom de ville ou à la main).	The # nearest receivers of each type. The position is set in the Settings tab (from the Internet, by city name or by hand).
+Limite de session	Session limit
+Limiteur	Limiter
+Liste d'origine	Default list
+Liste en cours de chargement…	List loading…
+Liste indisponible	List unavailable
+Liste publique des KiwiSDR	Public KiwiSDR list
+Liste vide	Empty list
+Liste vide : touche Actualiser.	Empty list: tap Refresh.
+Liste vide pour le moment.	List empty for now.
+Localiser	Locate
+Locator invalide (ex. JN#du)	Invalid locator (e.g. JN#du)
+Luminosité	Brightness
+Ma liste de stations	My station list
+Ma position	My position
+Mauvais fichier	Wrong file
+Mauvais fichier : il faut kiwi_console.ino.bin	Wrong file: kiwi_console.ino.bin is needed
+Meilleur récepteur pour cette fréquence	Best receiver for this frequency
+Mes favoris	My favourites
+Mesurer	Measure
+Mettre à jour la liste	Update the list
+Mise à jour du programme	Program update
+Mise à jour faite. La carte redémarre : la page se recharge dans # secondes.	Update done. The board restarts: the page reloads in # seconds.
+Mode nuit (écran atténué, heure et fréquence en grand, après un moment sans toucher)	Night mode (dimmed screen, large time and frequency, after a while without touch)
+Moniteur (test) sur l'écran	Monitor (test) on the screen
+Moyen	Medium
+Mémoire des réglages	Settings memory
+Mémoire libre	Free memory
+Nom	Name
+Nom du favori	Favourite name
+Noms des stations sur le waterfall	Station names on the waterfall
+Nouvelle session	New session
+Ondes courtes	Shortwave
+Ondes courtes (KiwiSDR, place libre)	Shortwave (KiwiSDR, free slot)
+Origine (ce mode)	Default (this mode)
+Origine (tous les modes)	Default (all modes)
+Ouverture du traducteur sur le PC…	Opening the translator on the PC…
+Palette	Palette
+Par Internet : la ville de ta connexion, parfois # à # km à côté (fausse avec un VPN ou une box #G). Une ville choisie ou une position saisie reste prioritaire. Ou saisis la latitude et la longitude :	From the Internet: the city of your connection, sometimes # to # km off (wrong with a VPN or a #G box). A chosen city or a typed position takes priority. Or type the latitude and longitude:
+Pas	Step
+Pas de carte SD	No SD card
+Pas de carte SD : le journal est perdu au redémarrage.	No SD card: the log is lost on restart.
+Pas de carte SD.	No SD card.
+Pas de waterfall sur le canal	No waterfall on channel
+Pas encore de favori	No favourite yet
+Pays	Country
+Point d'accès	Access point
+Position du locator	Locator position
+Position enregistrée	Position saved
+Pour ajouter tes stations : modifie	To add your stations: edit
+Première utilisation : installe le traducteur sur le PC avec	First use: install the translator on the PC with
+Propagation	Propagation
+Propagation du jour (NOAA)	Today's propagation (NOAA)
+Propriétaire	Owner
+Près de moi	Near me
+Préréglages	Presets
+Préréglages · stations fixes	Presets · fixed stations
+Quand c'est actif, changer d'onglet ici change aussi l'écran de la carte (Radio, Récepteurs, FM, Favoris…).	When active, changing tab here also changes the board screen (Radio, Receivers, FM, Favourites…).
+Quoi écouter	What to hear
+Radio FM	FM radio
+Radio FM (FM-DX)	FM radio (FM-DX)
+Radioamateurs	Amateur radio
+Rapide	Fast
+Recherche	Search
+Recherche EiBi sur le récepteur connecté	EiBi search on the connected receiver
+Recherche de	Searching for
+Recherche de la position…	Looking up the position…
+Recherche du meilleur récepteur	Looking for the best receiver
+Recherche du meilleur récepteur : suis l'écran de la carte	Looking for the best receiver: follow the board screen
+Recherche…	Searching…
+Redémarrer la carte	Restart the board
+Redémarrer la carte ?	Restart the board?
+Relire	Reload
+Remettre la bande passante d'origine de tous les modes ?	Restore the default bandwidth of every mode?
+Remplacer le fichier de la carte SD par la liste d'origine ?	Replace the SD card file with the default list?
+Remplacer les réglages et les favoris actuels par ceux de	Replace the current settings and favourites with those of
+Renommer	Rename
+Reprise automatique	Automatic resume
+Restaurer	Restore
+Restauré. La carte redémarre : la page se recharge dans # secondes.	Restored. The board restarts: the page reloads in # seconds.
+Retirer	Remove
+Rien encore	Nothing yet
+Rien encore : écoute une fréquence au moins # secondes.	Nothing yet: listen to a frequency for at least # seconds.
+Récepteurs	Receivers
+Récepteurs OpenWebRX qui captent au-dessus de # MHz (liste de receiverbook.de), triés par distance. Chaque récepteur propose ses bandes : choisis-la ensuite dans l'onglet Radio.	OpenWebRX receivers covering above # MHz (receiverbook.de list), sorted by distance. Each receiver offers its bands: pick one afterwards in the Radio tab.
+Réduction de bruit	Noise reduction
+Réglages	Settings
+Réserve audio	Audio buffer
+Résultats	Results
+STÉRÉO	STEREO
+Sauvegarde des réglages et des favoris	Backup of settings and favourites
+Sauver SD	Save SD
+Scan des favoris	Favourites scan
+Scan vers le bas	Scan down
+Scan vers le haut	Scan up
+Sensibilité du scan	Scan sensitivity
+Sessions	Sessions
+Seuil de l'AGC	AGC threshold
+Seulement les canaux que ce récepteur capte	Only the channels this receiver covers
+Signal WiFi	WiFi signal
+Signaux	Signals
+Son	Audio
+Squelch (silence quand personne ne parle)	Squelch (silence when nobody talks)
+Squelch : la carte regarde le waterfall à l'endroit du filtre et coupe le haut-parleur quand rien ne dépasse le bruit (Bas : s'ouvre facilement ; Haut : signaux nets seulement). AM synchrone : moins de distorsion quand une station d'ondes courtes s'évanouit. Reprise automatique : si la connexion tombe, la carte se reconnecte, puis passe sur le KiwiSDR libre le plus proche. Enregistrer à la voix : le fichier WAV ne contient que les passages où quelqu'un parle, avec un journal .txt (heure, fréquence, durée).	Squelch: the board watches the waterfall at the filter position and mutes the speaker when nothing rises above the noise (Low: opens easily; High: clear signals only). Synchronous AM: less distortion when a shortwave station fades. Automatic resume: if the connection drops, the board reconnects, then moves to the nearest free KiwiSDR. Voice-activated recording: the WAV file only holds the parts where someone talks, with a .txt log (time, frequency, duration).
+Station trouvée	Station found
+Station trouvée · reprise dans	Station found · resuming in
+Stations trouvées	Stations found
+Stations à l'écran (noms envoyés par le KiwiSDR) — cliquer pour écouter	Stations on screen (names sent by the KiwiSDR) — click to listen
+Supprimer	Delete
+Supprimer ce favori ?	Delete this favourite?
+Sur l'écran de la carte : appui court sur le bouton photo = une copie ; appui long = nouvelle session. Chaque session est un dossier de la carte SD (/kiwi/captures/S#…). Le bouton photo n'apparaît jamais sur les copies.	On the board screen: short press on the photo button = one screenshot; long press = new session. Each session is a folder on the SD card (/kiwi/captures/S#…). The photo button never appears on the screenshots.
+Sur le récepteur actuel	On the current receiver
+Sur le récepteur libre le plus proche de l'émetteur	On the free receiver nearest to the transmitter
+Système	System
+Test : couper le WiFi # s	Test: cut the WiFi for # s
+Test : liaison morte	Test: dead link
+Texte morse sur l'écran Radio	Morse text on the Radio screen
+Tous	All
+Tout	All
+Toutes	All
+Toute fréquence écoutée au moins # secondes est notée. Les # dernières sont ici ; avec une carte SD, tout l'historique est dans	Every frequency listened to for at least # seconds is logged. The last # are here; with an SD card the whole history is in
+Toutes les émissions à l'antenne en ce moment (ondes courtes surtout), d'après la base EiBi du récepteur. Quelques secondes.	Every broadcast on air right now (mostly shortwave), from the receiver's EiBi database. A few seconds.
+Traduction	Translation
+Traduction en français (bêta)	Translation into French (beta)
+Trouver par Internet	Find from the Internet
+Téléchargement lancé	Download started
+Télécharger (CSV)	Download (CSV)
+Télécharger la sauvegarde	Download the backup
+Télécharger la session (ZIP)	Download the session (ZIP)
+USB ou LSB	USB or LSB
+Vert	Green
+Vider	Empty
+Vider le journal ?	Empty the log?
+Vitesse du waterfall	Waterfall speed
+Webradios	Web radios
+WiFi de la maison	Home WiFi
+adresse	address
+adresse:port	address:port
+aucune annoncée	none announced
+aucune copie depuis le démarrage	no screenshot since start-up
+bouton photo sur l'écran	photo button on the screen
+canal	channel
+canaux	channels
+canaux · aérodromes :	channels · airfields:
+aérodromes	airfields
+carte injoignable	board unreachable
+cliquer pour écouter	click to listen
+en cours	in progress
+enregistrée	saved
+et il y a trop d'auditeurs : le son marche, pas l'image. Essaie un récepteur moins chargé.	and there are too many listeners: audio works, not the picture. Try a less busy receiver.
+ex. BBC, France, China, Romania	e.g. BBC, France, China, Romania
+flux solaire	solar flux
+fréquence	frequency
+kHz de large	kHz wide
+kHz · réserve	kHz · buffer
+km de l'émetteur)	km from the transmitter)
+latitude	latitude
+lecture coupée automatiquement (la carte avait redémarré pendant la lecture). Le bouton la remet.	playback stopped automatically (the board restarted during playback). The button resumes it.
+lecture coupée.	playback stopped.
+liaison morte	dead link
+locator (ex. JN#du)	locator (e.g. JN#du)
+longitude	longitude
+marine	marine
+message(s) en	message(s) in
+mode CW	CW mode
+mot de passe	password
+nom	name
+nom du réseau	network name
+ondes courtes	shortwave
+ondes courtes : compare le récepteur écouté à # KiwiSDR libres (# s environ) et garde le meilleur	shortwave: compares the current receiver with # free KiwiSDRs (about # s) and keeps the best
+ou une ville : Lyon, Brest…	or a city: Lyon, Brest…
+pas encore lue (premier essai # secondes après le démarrage).	not read yet (first try # seconds after start-up).
+pays	country
+plus proches affichés)	nearest shown)
+puis « Recharger ».	then “Reload”.
+radioamateurs	amateur radio
+reprise dans	resuming in
+récepteur	receiver
+récepteur le plus proche…	nearest receiver…
+réserve	buffer
+semble injoignable. Essayer quand même ?	seems unreachable. Try anyway?
+session S	session S
+source	source
+stations	stations
+stations fixes	fixed stations
+stations · source :	stations · source:
+sur la carte SD (une ligne par station : nom;kHz;mode;langue;pays;latitude;longitude;infos), remets la carte, puis « Recharger ».	on the SD card (one line per station: name;kHz;mode;language;country;latitude;longitude;info), put the card back, then “Reload”.
+touche Actualiser.	tap Refresh.
+touche ★ sur la radio.	tap ★ on the radio.
+trouvé	found
+trouvé(s)	found
+trouvée(s)	found
+ville	city
+« Ici » réglera la fréquence pour la prochaine connexion	“Here” will set the frequency for the next connection
+choisis un récepteur (onglet Récepteurs) pour écouter	choose a receiver (Receivers tab) to listen
+choisis une bande	choose a band
+connecte-toi à un récepteur VHF/UHF (onglet Récepteurs) pour écouter	connect to a VHF/UHF receiver (Receivers tab) to listen
+dernière période	last period
+pas de carte SD	no SD card
+pas de récepteur connecté	no receiver connected
+vitesse	speed
+Échec	Failed
+Échec : la carte ne répond pas.	Failed: the board does not answer.
+Échec : la carte ne répond plus. Recharge la page et vérifie la version.	Failed: the board no longer answers. Reload the page and check the version.
+Écoute	Listening
+Écouter	Listen
+Écouter une adresse	Listen to an address
+Écouter une adresse OpenWebRX	Listen to an OpenWebRX address
+Écran	Screen
+Écran de la carte	Board screen
+Écran et waterfall	Screen and waterfall
+Émetteur	Transmitter
+Étalonner l'écran tactile	Calibrate the touch screen
+écoute une fréquence au moins # secondes.	listen to a frequency for at least # seconds.
+émission(s) à l'antenne trouvée(s)	broadcast(s) on air found
+↻ Actualiser	↻ Refresh
+↻ Recharger depuis la SD	↻ Reload from the SD
+■ Arrêter	■ Stop
+■ Arrêter (	■ Stop (
+■ Arrêter le scan	■ Stop the scan
+▶ Lancer le traducteur	▶ Start the translator
+▶ Scanner	▶ Scan
+○ Cherche	○ Searching
+○ indisponible	○ unavailable
+○ traducteur arrêté	○ translator stopped
+● Calé	● Locked
+● copie en cours…	● screenshot in progress…
+● traducteur actif	● translator running
+★ = favori	★ = favourite
+★ Ajouter la station actuelle	★ Add the current station
+★ Favoris	★ Favourites
+⭳ Télécharger (CSV)	⭳ Download (CSV)
+📍 Proche	📍 Nearby
+📷 Copie d'écran	📷 Screenshot
+🔍 Aérodrome, canal, fréquence (ex. Nantes, ATIS, canal #)	🔍 Airfield, channel, frequency (e.g. Nantes, ATIS, channel #)
+🔍 Nom de la radio (ex. FIP, France Inter, BBC)	🔍 Station name (e.g. FIP, France Inter, BBC)
+🔍 Rechercher	🔍 Search
+🔍 Rechercher : nom, ville, adresse	🔍 Search: name, city, address
+🔍 Rechercher : nom, ville, pays, indicatif (ex. Vermont, K#VL)	🔍 Search: name, city, country, call sign (e.g. Vermont, K#VL)
+🔍 Serveur FM : ville, pays, nom (ex. Paris, Bordeaux, France)	🔍 FM server: city, country, name (e.g. Paris, Bordeaux, France)
+🔍 Station, pays, langue ou fréquence (ex. WINS, BBC, RFI, #)	🔍 Station, country, language or frequency (e.g. WINS, BBC, RFI, #)
+https://sdr.exemple.org/ ou hote:#	https://sdr.example.org/ or host:#
+monkiwi.ddns.net:#	mykiwi.ddns.net:#
+CW : mode CW · RTTY : USB ou LSB · FAX : USB, # kHz sous la fréquence annoncée · FT# : USB, sur les fréquences FT# (décodage toutes les # s, heure Internet)	CW: CW mode · RTTY: USB or LSB · FAX: USB, # kHz below the published frequency · FT#: USB, on the FT# frequencies (decoding every # s, Internet time)
+Captures	Screenshots
+Calé	Locked
+Cherche	Searching
+Flux KiwiSDR	KiwiSDR stream
+dans toutes les régions	in all regions
+https://monserveur.fmtuner.org	https://myserver.fmtuner.org
+plein	full
+proche	nearby
+injoignable	unreachable
+erreur	error
+émetteur	transmitter
+autres	others
+bandes	bands
+Explorateur de la carte SD	SD card explorer
+AGC arrêtée	AGC off
+📁 Fichiers SD	📁 SD files
+Fichiers SD	SD files

@@ -1,0 +1,43 @@
+// audio buffer test bench: an irregular network (packets of 1024 samples at 12 kHz, jitter and
+// stalls), an I2S task that reads 240 frames every 5 ms; dropouts, clicks and silence are counted.
+#include "audio.h"
+#include <math.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <random>
+extern uint32_t g_ms;
+int main(int argc, char **argv)
+{
+    int scen = argc > 1 ? atoi(argv[1]) : 0;
+    std::mt19937 rng(argc > 2 ? atoi(argv[2]) : 1);
+    std::exponential_distribution<double> ex(1.0);
+    aud::init(); aud::debit_entree(12000); aud::reserve_visee(350);
+    const int PAQ = 1024;                       // ~85 ms
+    double t_paquet = 0, ph = 0;                // arrival time of the next packet (ms)
+    double t_bloque = -1;
+    long clics = 0, trames_silence = 0, trames = 0; int16_t prec = 0; bool joue = false;
+    const double DUREE = 600000;                // 10 minutes
+    int16_t buf[PAQ], st[480];
+    for (double t = 0; t < DUREE; t += 5) {
+        g_ms = (uint32_t)t;
+        // network: the packets arrive; scenario 0 = regular, 1 = jitter, 2 = jitter + stalls
+        while (t_paquet <= t) {
+            for (int i = 0; i < PAQ; i++) { ph += 2 * M_PI * 440 / 12000; buf[i] = (int16_t)(6000 * sin(ph)); }
+            aud::pousser(buf, PAQ);
+            double base = PAQ * 1000.0 / 12000;
+            double d = base;
+            if (scen >= 1) d = base * 0.4 + base * 0.6 * ex(rng);           // jitter (average kept)
+            if (scen >= 2 && std::uniform_real_distribution<double>(0, 1)(rng) < 0.004) d += 500 + 700 * std::uniform_real_distribution<double>(0, 1)(rng);   // WiFi stall
+            t_paquet += d;
+        }
+        aud::lire_sortie(st, 240);
+        for (int i = 0; i < 240; i++) {
+            int16_t v = st[2 * i];
+            trames++;
+            if (abs(v - prec) > 1500) clics++;                      // jump impossible for a 440 Hz sine wave
+            if (v == 0 && prec == 0) trames_silence++;
+            prec = v;
+        }
+    }
+    printf("scenario %d : coupures %u, clics %ld, silence %.1f s, reserve finale %d ms\n", scen, (unsigned)aud::coupures(), clics, trames_silence / 48000.0, aud::reserve_ms());
+}

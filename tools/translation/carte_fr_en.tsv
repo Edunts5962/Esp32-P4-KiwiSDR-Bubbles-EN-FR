@@ -1,0 +1,1222 @@
+# % occupée	# % used
+# -> # octets	# -> # bytes
+# Ko libres	# KB free
+# MHz enregistrée	# MHz saved
+# MHz · capteurs	# MHz · sensors
+# bandes	# bands
+# canaux	# channels
+# cm · radioamateurs	# cm · amateur radio
+# coupures	# dropouts
+# dans l'annuaire	# in the directory
+# disponibles	# available
+# doigts vus	# fingers seen
+# doigts vus : pincement OK	# fingers seen: pinch OK
+# en tout	# in total
+# favoris	# favourites
+# favoris maximum	# favourites maximum
+# favoris maximum : appui long pour en retirer	# favourites maximum: long press to remove one
+# images/s	# frames/s
+# kHz sous la fréquence annoncée	# kHz below the published frequency
+# km du récepteur	# km from the receiver
+# ko/s · # images/s	# KB/s · # frames/s
+# lignes/min	# lines/min
+# m · radioamateurs	# m · amateur radio
+# m · radiodiffusion	# m · broadcast
+# mots/min	# wpm
+# octets	# bytes
+# paquet(s) manquant(s)	# missing packet(s)
+# places libres	# free slots
+# recepteurs	# receivers
+# refus	# refused
+# récepteurs (liste gardée)	# receivers (list kept)
+# récepteurs en ligne	# receivers online
+# s au plus	# s at most
+# serveurs FM	# FM servers
+# · (vide)	# · (empty)
+#/# auditeurs	#/# listeners
+(appui long sur un favori pour le retirer)	(long press a favourite to remove it)
+(autre PI)	(other PI)
+(carte SD)	(SD card)
+(dernière # o)	(last # B)
+(liste incomplète)	(incomplete list)
+(pas de note nette)	(no clear note)
+(remplissage)	(filling)
+(sans RDS)	(no RDS)
+(vide)	(empty)
++  Chercher	+  Search
++ et − : zoom	+ and −: zoom
++# dB sur le bruit	+# dB above noise
+réduction de bruit	noise reduction
+AGC du KiwiSDR lent avec maintien (meilleur contre l'évanouissement).	KiwiSDR AGC slow with hang (better against fading).
+AGC lent et filtre # à # Hz (le bas de la bande n'est plus coupé à # Hz).	Slow AGC and # to # Hz filter (the bottom of the band is no longer cut at # Hz).
+AGC rapide	fast AGC
+AGC moyen	medium AGC
+AGC, bruit	AGC, noise
+AM auto	Auto AM
+AM auto : filtre, anti-parasites, réserve audio, AM synchrone sur évanouissement.	Auto AM: filter, noise blanker, audio buffer, synchronous AM on fading.
+AM en Smart RX	AM in Smart RX
+AM simple	Plain AM
+AM simple : signal stable	Plain AM: steady signal
+AM synchrone	Synchronous AM
+AM synchrone : sur un KiwiSDR seulement	Synchronous AM: KiwiSDR only
+AM, BLU et CW sur KiwiSDR seulement	AM, SSB and CW on KiwiSDR only
+BLU et CW sur KiwiSDR seulement	SSB and CW on KiwiSDR only
+ARRÊTÉ	STOPPED
+Accord fin	Fine tuning
+Accord à l'oreille	Tuning by ear
+Accès accepté	Access granted
+Accès accepté, son à # Hz	Access granted, audio at # Hz
+Accès refusé par le récepteur	Access refused by the receiver
+Adresse	Address
+Adresse OpenWebRX invalide	Invalid OpenWebRX address
+Adresse non comprise (ex.	Address not understood (e.g.
+Adresse non comprise (ex. : kiwi.exemple.fr:#)	Address not understood (e.g. kiwi.example.com:#)
+Afrique	Africa
+Afrique du Sud	South Africa
+Aigus	Treble
+Ailleurs sur l'écran	Elsewhere on the screen
+Ailleurs sur l'écran : arrêt	Elsewhere on the screen: stop
+Ajoute-les depuis le portail web (menu WiFi)	Add them from the web portal (WiFi menu)
+Ajouter aux favoris	Add to favourites
+Ajouté à la main	Added by hand
+Ajouté à tes récepteurs (étoile)	Added to your receivers (star)
+Albanie	Albania
+Algérie	Algeria
+Allemagne	Germany
+Aller sur FT#	Go to FT#
+Ampli actif bas	Amplifier active low
+Amér.	Amer.
+Andorre	Andorra
+Angleterre	England
+Annuaire injoignable	Directory unreachable
+Annuaire libre radio-browser.info	Free directory radio-browser.info
+Antarctique	Antarctica
+Anti-paras.	Blanker
+Anti-siffl.	Notch
+Anti-sifflement coupé en CW	Notch filter off in CW
+Appel # cm	Calling # cm
+Appel # m	Calling # m
+Arabie saoudite	Saudi Arabia
+Argentine	Argentina
+Arménie	Armenia
+Arrêt	Off
+Arrêt sur le canal qui parle	Stops on the active channel
+Arrêt sur le favori qui parle	Stops on the active favourite
+Arrête d'abord l'enregistrement	Stop the recording first
+Arrêter	Stop
+Arrêter garde ce qui est mesuré	Stop keeps what was measured
+Arrêter la FM	Stop FM
+Arrêter la webradio	Stop web radio
+Asie	Asia
+Attente de l'accès…	Waiting for access…
+Attente du son…	Waiting for audio…
+Attente du waterfall…	Waiting for waterfall…
+Aucun KiwiSDR libre trouvé	No free KiwiSDR found
+Aucun autre serveur n'a pu être mesuré	No other server could be measured
+Aucun aérodrome à moins de # km du récepteur	No airfield within # km of the receiver
+Aucun canal	No channel
+Aucun canal de la liste dans cette bande	No listed channel in this band
+choisis une autre bande	choose another band
+Aucun favori	No favourites
+Aucun favori : touche l'étoile sur l'écran Radio	No favourites: tap the star on the Radio screen
+Aucun favori SDR	No SDR favourites
+Aucun favori dans cette bande	No favourites in this band
+Aucun favori pour ce récepteur	No favourites for this receiver
+Aucun récepteur	No receiver
+Aucun récepteur adapté dans la liste	No suitable receiver in the list
+Aucun récepteur n'a pu être mesuré	No receiver could be measured
+Aucun récepteur ne capte cette fréquence	No receiver covers this frequency
+Aucun récepteur perso	No personal receiver
+Aucun récepteur proche ne capte cette bande	No nearby receiver covers this band
+Aucun récepteur trouvé	No receiver found
+Aucun serveur FM	No FM server
+Aucune clé SDR disponible	No SDR dongle available
+Aucune station trouvée	No station found
+Aucune webradio	No web radio
+Aucune webradio favorite	No favourite web radio
+Audio : AGC, bruit	Audio: AGC, noise
+Audio compressé	Compressed audio
+Audio · Écran	Audio · Screen
+Australie	Australia
+Autriche	Austria
+Avions	Aircraft
+Avions sur l'Atlantique	Aircraft over the Atlantic
+Azerbaïdjan	Azerbaijan
+Açores	Azores
+Bahreïn	Bahrain
+Baléares	Balearic Islands
+Bande # à # MHz	Band # to # MHz
+Bande aviation	Airband
+Bande passante	Bandwidth
+Bandes	Bands
+Bandes : attente du récepteur…	Bands: waiting for the receiver…
+Bandes de ce récepteur	Bands of this receiver
+Bandes passantes d'origine pour tous les modes	Default bandwidths for all modes
+Barbade	Barbados
+Barres	Bars
+Basse	Low
+Belgique	Belgium
+Bermudes	Bermuda
+Birmanie	Myanmar
+Biélorussie	Belarus
+Bolivie	Bolivia
+Bornes	Limits
+Bornes du scan	Scan limits
+Bornes du scan effacées	Scan limits cleared
+Bosnie	Bosnia
+Bouton	Knob
+Bouton : bande passante	Knob: bandwidth
+Bouton : boutons	Knob: buttons
+Bouton : fréquence	Knob: frequency
+Bouton : volume	Knob: volume
+Bouton rotatif	Rotary knob
+Bouton rotatif : zoom	Rotary knob: zoom
+Brésil	Brazil
+Bulgarie	Bulgaria
+Bénin	Benin
+CONNECTÉ	CONNECTED
+Calage	Lock
+Calage sur le pic	Snap to peak
+Cale le signal CW dans le filtre	Put the CW signal in the filter
+Calé	Locked
+Calé sur la porteuse	Locked on the carrier
+Calé sur la porteuse : # Hz	Locked on the carrier: # Hz
+Calé sur la raie	Locked on the line
+Calé sur la raie : # Hz	Locked on the line: # Hz
+Cambodge	Cambodia
+Cameroun	Cameroon
+Canal #	Channel #
+Canal # : pas de waterfall (réservé # à #)	Channel #: no waterfall (reserved # to #)
+Canal # : waterfall disponible	Channel #: waterfall available
+Canaries	Canary Islands
+Canaux	Channels
+Canaux VHF	VHF channels
+Canaux VHF : connecte-toi à un récepteur VHF/UHF (Récepteurs)	VHF channels: connect to a VHF/UHF receiver (Receivers)
+Cap-Vert	Cape Verde
+Carte	Map
+Carte SD	SD card
+Carte SD formatée (FAT#)	SD card formatted (FAT#)
+Carte SD lue	SD card read
+Carte SD pleine ou retirée	SD card full or removed
+Carte du monde	World map
+Case vide	Empty slot
+Case vide : appui long pour y mettre la station écoutée	Empty slot: long press to store the current station
+Caïmans	Cayman Islands
+Ce récepteur est plein	This receiver is full
+Ce récepteur ne capte aucun de ces canaux	This receiver covers none of these channels
+Ce serveur ne laisse pas changer la fréquence	This server does not allow changing the frequency
+Centrafrique	Central African Rep.
+Changer	Change
+Chargement de la liste FM…	Loading FM list…
+Chargement de la liste VHF/UHF…	Loading VHF/UHF list…
+Chargement de la liste…	Loading list…
+Chargement…	Loading…
+Cherche	Searching
+Chili	Chile
+Chine	China
+Choisis un autre récepteur VHF/UHF	Choose another VHF/UHF receiver
+Choisis une station	Choose a station
+Choisis une station · recherche par nom : page web	Choose a station · search by name: web page
+Chypre	Cyprus
+Classique	Classical
+Clavier	Keyboard
+Colombie	Colombia
+Commandes	Controls
+Comores	Comoros
+Compteurs remis à zéro	Counters reset
+Configure le WiFi	Set up WiFi
+Configure le WiFi d'abord	Set up WiFi first
+Confirmer ?	Confirm?
+Connecte-toi d'abord à un récepteur	Connect to a receiver first
+Connecte-toi d'abord à un serveur FM	Connect to an FM server first
+Connecter	Connect
+Connecté	Connected
+Connexion au WiFi…	Connecting to WiFi…
+Connexion au récepteur perdue	Connection to the receiver lost
+Connexion du son…	Connecting audio…
+Connexion perdue	Connection lost
+Connexion perdue, nouvel essai…	Connection lost, retrying…
+Connexion à	Connecting to
+Connexions OK	Connections OK
+Connexions refusées	Connections refused
+Connexions reportées	Connections postponed
+Connexions reportées : # · allocations ratées : #	Connections postponed: # · failed allocations: #
+Connexion…	Connecting…
+Contraste du waterfall	Waterfall contrast
+Copie d'écran # enregistrée (session S#)	Screenshot # saved (session S#)
+Notes	Notes
+Notes de version	Release notes
+Corée du Nord	North Korea
+Corée du Sud	South Korea
+Courbe	Curve
+Croatie	Croatia
+Crète	Crete
+Crêtes du spectre	Spectrum peaks
+Côte d'Ivoire	Ivory Coast
+DCF# · horloge (Allemagne)	DCF# · clock (Germany)
+DMA # o libres	DMA # B free
+DMA # o libres, bloc #	DMA # B free, block #
+DMA # o libres, bloc # : waterfall ralenti	DMA # B free, block #: waterfall slowed
+DMA interne libre	Free internal DMA
+DMA le plus bas	Lowest DMA
+DSP Auto : filtre adapté au mode (voix, musique, CW)	DSP Auto: filter suited to the mode (voice, music, CW)
+DSP DX : voix + réduction de bruit faite par la carte	DSP DX: voice + noise reduction by the board
+DSP Musique	DSP Music
+DSP Musique : graves gardés, # – # Hz	DSP Music: bass kept, # – # Hz
+DSP Voix	DSP Voice
+DSP Voix : # – # Hz, parole plus nette	DSP Voice: # – # Hz, clearer speech
+DSP arrêté	DSP off
+DSP arrêté : son du récepteur tel quel	DSP off: receiver audio as is
+DWD · carte météo FAX	DWD · weather chart FAX
+DWD · météo marine RTTY	DWD · marine weather RTTY
+Danemark	Denmark
+Decodeurs	Decoders
+Dernier essai	Last attempt
+Dernier essai : échec	Last attempt: failed
+Direct : réglages à la main (Réglages › AM synchrone)	Direct: manual settings (Settings › Synchronous AM)
+Dodécanèse	Dodecanese
+Dominique	Dominica
+Douce	Soft
+Décalage du filtre	Filter shift
+Décalage du filtre : centré	Filter shift: centred
+Décodage dans # s	Decoding in # s
+Décodeurs	Decoders
+Déconnecté	Disconnected
+Déjà dans les favoris	Already in favourites
+Détresse aviation	Aviation distress
+Effacer	Clear
+Effacer la liste	Clear the list
+En attente d'une image…	Waiting for an image…
+En attente de la fin de la période…	Waiting for the end of the period…
+En cours #:#	Running #:#
+En écoute	Listening
+Enregistrement	Recording
+Enregistrement à la voix	Voice-activated recording
+Enregistrer	Record
+Enregistrer à la voix	Voice-activated recording
+Enregistré	Saved
+Entre bornes	Between limits
+Erreur du récepteur	Receiver error
+Espace	Space
+Espagne	Spain
+Estonie	Estonia
+Europe (intégrée)	Europe (built-in)
+FM arrêtée	FM stopped
+FM trouvees	FM found
+FRS/GMRS · talkies-walkies	FRS/GMRS · walkie-talkies
+FT# : filtres audio coupés	FT#: audio filters off
+FT# · radioamateurs # m	FT# · amateur radio # m
+Faible	Low
+Favori ajouté	Favourite added
+Favori renommé	Favourite renamed
+Favori retiré	Favourite removed
+Favoris	Favourites
+Favoris rapides	Quick favourites
+Fermer la recherche	Close search
+Fidji	Fiji
+Finlande	Finland
+Flux	Flux
+Flux · écran	Stream · screen
+Format non lu	Unreadable format
+Formater	Format
+Fort	High
+Forte	Strong
+Frequence	Frequency
+Fréquence	Frequency
+Fréquence hors bande (# à # kHz)	Frequency out of band (# to # kHz)
+Féroé	Faroe Islands
+Gain fixe	Fixed gain
+Gain normal	Normal gain
+Galles	Wales
+Gambie	Gambia
+Glisser pour faire défiler	Swipe to scroll
+Grandes ondes	Long wave
+Grandes ondes · radiodiffusion	Long wave · broadcast
+Graves	Bass
+Grenade	Grenada
+Groenland	Greenland
+Grèce	Greece
+Guinée	Guinea
+Guinée équat.	Equat. Guinea
+Guinée-Bissau	Guinea-Bissau
+Guyane	French Guiana
+Géorgie	Georgia
+Haut	High
+Haute	High
+Hawaï	Hawaii
+Haïti	Haiti
+Heure inconnue	Time unknown
+Heure inconnue : en attente de l'heure Internet	Time unknown: waiting for Internet time
+Hongrie	Hungary
+Horaires vérifiés le #/#/# (hiver #-#)	Schedules checked on #/#/# (winter #-#)
+Hors de la bande	Out of band
+Hors de la bande : choisis d'abord une autre bande à gauche	Out of band: first choose another band on the left
+Hors ligne	Offline
+IQ Expert : AM, BLU et CW sur KiwiSDR seulement	IQ Expert: AM, SSB and CW on KiwiSDR only
+IQ Expert : Smart RX + démodulation par la carte (flux IQ sans compression)	IQ Expert: Smart RX + demodulation by the board (uncompressed IQ stream)
+IQ Expert : démarrage…	IQ Expert: starting…
+IQ Expert en marche	IQ Expert running
+IQ Expert en marche · démodulation par la carte	IQ Expert running · demodulation by the board
+IQ Expert en pause	IQ Expert paused
+Iles Vierges GB	British Virgin Islands
+Iles Vierges US	US Virgin Islands
+Impossible de créer le fichier	Cannot create the file
+Inde	India
+Indonésie	Indonesia
+Interne (toute)	Internal (all)
+Inverser	Invert
+Inversé	Inverted
+Irl. du Nord	N. Ireland
+Irlande	Ireland
+Islande	Iceland
+Israël	Israel
+Italie	Italy
+Jamaïque	Jamaica
+Japon	Japan
+Jordanie	Jordan
+Jour	Day
+Kirghizistan	Kyrgyzstan
+Koweït	Kuwait
+La bande choisie ne couvre pas cette fréquence	The chosen band does not cover this frequency
+Lance un scan avec les boutons de recherche de l'écran Radio FM	Start a scan with the search buttons of the FM Radio screen
+Lancer	Start
+Le meilleur récepteur ne répond plus	The best receiver no longer answers
+Le meilleur serveur ne répond plus	The best server no longer answers
+Le récepteur ne répond pas aux demandes de noms de stations	The receiver does not answer station name requests
+Le waterfall est réservé aux canaux # à # (le son marche)	The waterfall is reserved for channels # to # (audio works)
+Lent	Slow
+Lettonie	Latvia
+Liaison	Link
+Liban	Lebanon
+Libye	Libya
+Ligne	Line
+Ligne #	Line #
+Limiteur de volume	Volume limiter
+Liste	List
+Liste FM	FM list
+Liste FM indisponible	FM list unavailable
+Liste FM pas encore chargée	FM list not loaded yet
+Liste FM vide	FM list empty
+Liste FM vide : ouvre Serveurs	FM list empty: open Servers
+Liste VHF/UHF pas encore chargée	VHF/UHF list not loaded yet
+Liste VHF/UHF vide	VHF/UHF list empty
+Liste VHF/UHF vide : ouvre Récepteurs	VHF/UHF list empty: open Receivers
+Liste des KiwiSDR en chargement	KiwiSDR list loading
+Liste des KiwiSDR en chargement : réessaie dans un instant	KiwiSDR list loading: try again in a moment
+Liste des KiwiSDR vide	KiwiSDR list empty
+Liste des KiwiSDR vide : ouvre Récepteurs	KiwiSDR list empty: open Receivers
+Liste des récepteurs vide	Receiver list empty
+Liste des récepteurs vide : ouvre Récepteurs	Receiver list empty: open Receivers
+Liste indisponible	List unavailable
+Liste pas encore chargée	List not loaded yet
+Liste perso pleine	Personal list full
+Liste perso pleine : connexion sans l'ajouter	Personal list full: connecting without adding it
+Liste vide	Empty list
+Lituanie	Lithuania
+Localiser	Locate
+Loupe	Magnifier
+Loupe audio	Audio magnifier
+Loupe audio : analyse du son en cours…	Audio magnifier: analysing audio…
+Luminosité	Brightness
+MAX ici	MAX here
+MIN ici	MIN here
+MSF · horloge (Royaume-Uni)	MSF · clock (United Kingdom)
+Ma position	My position
+Macédoine du N.	N. Macedonia
+Madère	Madeira
+Malaisie	Malaysia
+Malaisie (Est)	Malaysia (East)
+Malouines	Falklands
+Malte	Malta
+Mariannes	Mariana Islands
+Marine canal #	Marine channel #
+Maroc	Morocco
+Masquer	Hide
+Matin	Morning
+Maurice	Mauritius
+Mauritanie	Mauritania
+Meilleur	Best
+Meilleur dans la liste	Best in the list
+Meilleur récepteur	Best receiver
+Meilleur serveur	Best server
+Meilleur serveur : écoute d'abord une station FM	Best server: listen to an FM station first
+Memoire	Memory
+Menu général	Main menu
+Mesure	Measure
+Mesure arrêtée	Measurement stopped
+Mesure arrêtée : déconnecté	Measurement stopped: disconnected
+Mesure des bandes en cours	Band measurement running
+Mesure des bandes…	Measuring bands…
+Mesure faite	Measured
+Mesurer	Measure
+Mesuré	Measured
+Mesuré : bande en cours seulement	Measured: current band only
+Mesuré il y a # min	Measured # min ago
+Mesuré à l'instant	Measured just now
+Mexique	Mexico
+Micronésie	Micronesia
+Mise en réserve…	Buffering…
+Mise à jour en cours	Update in progress
+Mise à jour en cours, réessaie dans # min	Update in progress, try again in # min
+Mode nuit	Night mode
+Moldavie	Moldova
+Monde	World
+Moniteur (test)	Monitor (test)
+Monténégro	Montenegro
+Mot de passe refusé ou places réservées	Password refused or slots reserved
+Moy+max	Avg+max
+Moyen	Medium
+Moyenne du spectre	Spectrum averaging
+Musique	Music
+Mémoire (DMA)	Memory (DMA)
+Mémoire DMA	DMA memory
+Mémoire DMA basse	Low DMA memory
+Mémoire DMA basse : waterfall ralenti, son compressé	Low DMA memory: waterfall slowed, audio compressed
+Mémoire des réglages	Settings memory
+Mémoire des réglages : bilan impossible	Settings memory: report unavailable
+Mémoire insuffisante	Not enough memory
+Mémoire pleine	Memory full
+Mémoire pleine : réglage non enregistré	Memory full: setting not saved
+Même bouton	Same button
+Même bouton : plus vite · ailleurs : arrêt	Same button: faster · elsewhere: stop
+Namibie	Namibia
+Nom de ville trop court	City name too short
+Nom du favori	Favourite name
+Nom, lieu ou adresse	Name, place or address
+Noms des stations	Station names
+Norvège	Norway
+Note # Hz	Tone # Hz
+Nouv.-Calédonie	New Caledonia
+Nouvel essai automatique dans # s (# fois)	Automatic retry in # s (# times)
+Nouvelle	New
+Nouvelle session de copies d'écran	New screenshot session
+Nouvelle-Zélande	New Zealand
+Nuit	Night
+Népal	Nepal
+Océan.	Ocean.
+Ondes courtes	Shortwave
+Ondes courtes (KiwiSDR, place libre)	Shortwave (KiwiSDR, free slot)
+Ondes courtes : chargement…	Shortwave: loading…
+Ondes courtes : liste vide	Shortwave: empty list
+OpenWebRX : canal ouvert	OpenWebRX: channel open
+OpenWebRX · receiverbook.de · triés par distance	OpenWebRX · receiverbook.de · sorted by distance
+Origine	Default
+Oublier ce WiFi (appui long)	Forget this WiFi (long press)
+Ouganda	Uganda
+Ouverture de la session…	Opening session…
+Ouzbékistan	Uzbekistan
+P# · vide	P# · empty
+PMR# canal #	PMR# channel #
+PMR# · talkies-walkies	PMR# · walkie-talkies
+Papouasie	Papua
+Paras. auto	Blanker auto
+Paras. faible	Blanker low
+Paras. fort	Blanker high
+Paras. moyen	Blanker medium
+Pas d'accord	Tuning step
+Pas d'autre récepteur VHF/UHF à comparer	No other VHF/UHF receiver to compare
+Pas d'autre récepteur libre à comparer	No other free receiver to compare
+Pas d'autre serveur FM libre à comparer	No other free FM server to compare
+Pas dans la liste	Not in the list
+Pas dans la liste : touche la ligne bleue pour t'y connecter	Not in the list: tap the blue line to connect
+Pas de carte SD	No SD card
+Pas de carte SD : vérifie qu'elle est en FAT#	No SD card: check it is FAT#
+Pas de connexion Internet	No Internet connection
+Pas de porteuse nette ici	No clear carrier here
+Pas de porteuse nette ici : essaie Meilleur	No clear carrier here: try Best
+Pas de réponse du récepteur	No answer from the receiver
+Pas de son du serveur	No audio from the server
+Pas de station morse assez forte ici	No strong enough Morse station here
+Pas de waterfall	No waterfall
+Pas de waterfall : mesure impossible	No waterfall: cannot measure
+Pas de waterfall sur le canal #	No waterfall on channel #
+Pas encore de favori	No favourite yet
+Pas encore de favori : touche l'étoile d'une station	No favourite yet: tap a station's star
+Pause du scan	Scan pause
+Pays-Bas	Netherlands
+Perso	Personal
+Petites ondes	Medium wave
+Petites ondes · radiodiffusion	Medium wave · broadcast
+Phosphore	Phosphor
+Plus proche	Nearest
+Point d'accès	Access point
+Pologne	Poland
+Polynésie	Polynesia
+Portail	Portal
+Portail : ouvre cette adresse sur ton téléphone	Portal: open this address on your phone
+Portail web	Web portal
+Porto Rico	Puerto Rico
+Position par Internet non trouvée	Position from the Internet not found
+Pour écouter	To listen
+Pour écouter : Récepteurs > VHF/UHF	To listen: Receivers > VHF/UHF
+Proches	Nearby
+Propr.	Own
+Préréglages	Presets
+Préréglages · stations fixes	Presets · fixed stations
+Présélection #	Preset #
+Présélection # : # MHz enregistrée	Preset #: # MHz saved
+Pérou	Peru
+Quelques secondes	A few seconds
+Quoi ecouter	What to hear
+Quoi écouter	What to hear
+Quoi écouter ›	What to hear ›
+RD Congo	DR Congo
+Raccourcis bandes	Band shortcuts
+Radio FM : chargement…	FM radio: loading…
+Radio FM : liste vide	FM radio: empty list
+Radio FM : par les serveurs FM-DX	FM radio: through FM-DX servers
+Radioam.	Ham
+Radioamateurs	Amateur radio
+Rapide	Fast
+Recepteurs	Receivers
+Recherche arrêtée	Search stopped
+Recherche dans l'annuaire…	Searching the directory…
+Recherche de la position…	Finding position…
+Recherche de ville impossible	City search failed
+Reconnexion…	Reconnecting…
+Reglages	Settings
+Relire	Reload
+Remise à zéro	Reset
+Renommer ce favori ?	Rename this favourite?
+Reprise	Resume
+Reprise : nouvelle connexion…	Resume: new connection…
+Reprise automatique	Automatic resume
+Reprise impossible	Cannot resume
+Reprise impossible : aucun récepteur libre	Cannot resume: no free receiver
+Reprise impossible : choisis un récepteur	Cannot resume: choose a receiver
+Rester ici	Stay here
+Retirer des favoris	Remove from favourites
+Rien à mesurer dans la bande en cours	Nothing to measure in the current band
+Rien à mesurer ici	Nothing to measure here
+Roumanie	Romania
+Russie	Russia
+Russie (Asie)	Russia (Asia)
+RÉGLAGES	SETTINGS
+Règle d'abord MIN et MAX (ligne suivante)	Set MIN and MAX first (next line)
+Récepteur en maintenance	Receiver under maintenance
+Récepteur injoignable	Receiver unreachable
+Récepteur injoignable (hors ligne ?)	Receiver unreachable (offline?)
+Récepteur injoignable, nouvel essai…	Receiver unreachable, retrying…
+Récepteur perso retiré	Personal receiver removed
+Récepteur plein	Receiver full
+Récepteur plein (redirection impossible)	Receiver full (redirect impossible)
+Récepteur plein : redirection n°#	Receiver full: redirect no. #
+Récepteur plein, réessaie plus tard	Receiver full, try again later
+Récepteurs	Receivers
+Récepteurs > VHF/UHF	Receivers > VHF/UHF
+Réception	Reception
+Réception Direct	Direct reception
+Réception Direct : le KiwiSDR fait tout, aucun réglage automatique	Direct reception: the KiwiSDR does everything, no automatic setting
+Réd. bruit	Noise red.
+Réessayer	Retry
+Réglages	Settings
+Réglages (NVS)	Settings (NVS)
+Réglages (NVS) : # % occupée · # places libres · # refus	Settings (NVS): # % used · # free slots · # refused
+Rép. dominicaine	Dominican Rep.
+Réseau	Network
+Réserve audio	Audio buffer
+Réserve son	Audio buffer
+Réunion	Reunion
+Saint-Marin	San Marino
+Sainte-Hélène	St Helena
+Sainte-Lucie	St Lucia
+Salomon	Solomon Islands
+Salvador	El Salvador
+Sao Tomé	Sao Tome
+Sardaigne	Sardinia
+Sauver SD	Save SD
+Scan : où chercher	Scan: where to search
+Scan arrêté	Scan stopped
+Scan arrêté : tu restes sur cette station	Scan stopped: you stay on this station
+Scan des canaux	Channel scan
+Scan des canaux : connecte-toi à un récepteur VHF/UHF	Channel scan: connect to a VHF/UHF receiver
+Scanner	Scan
+Sensibilité scan	Scan sensitivity
+Serbie	Serbia
+Serveur hors ligne	Server offline
+Serveur hors ligne : nouvel essai quand même	Server offline: retrying anyway
+Serveur injoignable	Server unreachable
+Serveur injoignable, nouvel essai…	Server unreachable, retrying…
+Serveur verrouillé	Server locked
+Serveur verrouillé : écoute seule	Server locked: listen only
+Serveurs FM	FM servers
+Service de position injoignable	Position service unreachable
+Session terminée par le récepteur	Session ended by the receiver
+Seuil AGC	AGC threshold
+Seuils d'admission (fixes)	Admission thresholds (fixed)
+Shannon Volmet · météo aviation	Shannon Volmet · aviation weather
+Sicile	Sicily
+Signal : la mesure commence…	Signal: measurement starting…
+Signal RTTY : USB ou LSB	RTTY signal: USB or LSB
+Signal sur # minutes	Signal over # minutes
+Signal sur # s	Signal over # s
+Signal sur # s · de # à # dBm (écart # dB)	Signal over # s · # to # dBm (spread # dB)
+Singapour	Singapore
+Slovaquie	Slovakia
+Slovénie	Slovenia
+Smart RX + démodulation par la carte (flux IQ sans compression)	Smart RX + demodulation by the board (uncompressed IQ stream)
+Smart RX : filtre, parasites, synchro et bande la moins gênée réglés seuls	Smart RX: filter, blanker, sync and cleanest sideband set automatically
+Smart RX agit en AM	Smart RX works in AM
+Smart RX agit en AM : filtre, parasites, synchro, bande	Smart RX works in AM: filter, blanker, sync, sideband
+Soir	Evening
+Somalie	Somalia
+Son coupé	Audio cut
+Son coupé, nouvel essai…	Audio cut, retrying…
+Son reçu	Audio received
+Soudan	Sudan
+Spectre et waterfall ›	Spectrum and waterfall ›
+Spectre pas encore reçu	Spectrum not received yet
+Spectre pas encore reçu : réessaie	Spectrum not received yet: try again
+St-Barthélemy	St Barthelemy
+St-Pierre-et-Miquelon	St Pierre and Miquelon
+Station spatiale ISS	ISS space station
+Station trouvée	Station found
+Station trouvée · reprise dans # s	Station found · resuming in # s
+Stations AM sûres	Reliable AM stations
+Stations trouvées	Stations found
+Stéréo	Stereo
+Suisse	Switzerland
+Suit la page web	Follows the web page
+Suite…	More…
+Suède	Sweden
+Système	System
+Sénégal	Senegal
+Tadjikistan	Tajikistan
+Tanzanie	Tanzania
+Tape un nom, une ville, un pays ou une adresse	Type a name, a city, a country or an address
+Taïwan	Taiwan
+Tchad	Chad
+Tchéquie	Czechia
+Terres australes	French Southern Lands
+Test : WiFi coupé # s	Test: WiFi off # s
+Test : liaison coupée, reprise attendue	Test: link cut, resume expected
+Test impossible	Test impossible
+Test impossible : WiFi pas connecté	Test impossible: WiFi not connected
+Test impossible : pas d'écoute KiwiSDR	Test impossible: not listening to a KiwiSDR
+Texte morse (Radio)	Morse text (Radio)
+Thaïlande	Thailand
+Touche d'abord un récepteur sur la carte	First tap a receiver on the map
+Touche l'écran pour arrêter	Tap the screen to stop
+Touche la bande pour aller sur une fréquence FT#	Tap the band to go to an FT# frequency
+Touche la flèche en haut à droite	Tap the arrow at the top right
+Touche un récepteur pour le choisir	Tap a receiver to choose it
+Toucher	Tap
+Toucher : écouter (récepteur proche si besoin) · Meilleur : comparer	Tap: listen (nearby receiver if needed) · Best: compare
+Toucher une ligne change de récepteur	Tapping a line changes receiver
+Toucher une ligne change de récepteur · Liste  ›	Tapping a line changes receiver · List  ›
+Tous	All
+Tout	All
+Toute la bande	Whole band
+Trinité	Trinidad
+Tunisie	Tunisia
+Turkménistan	Turkmenistan
+Turks-et-Caïcos	Turks and Caicos
+Turquie	Turkey
+Téléchargement de la liste FM…	Downloading FM list…
+Téléchargement de la liste VHF/UHF…	Downloading VHF/UHF list…
+Téléchargement de la liste…	Downloading list…
+USB, # kHz sous la fréquence annoncée	USB, # kHz below the published frequency
+Un seul favori ici	Only one favourite here
+Un seul favori ici : rien à scanner	Only one favourite here: nothing to scan
+Une seule connexion par adresse	Only one connection per address
+Valide avec OK, ou la flèche pour garder l'ancien nom	Confirm with OK, or the arrow to keep the old name
+Vert	Green
+Vert : appel général (CQ) · touche une station	Green: general call (CQ) · tap a station
+Ville introuvable	City not found
+Vitesse waterfall	Waterfall speed
+Viêt Nam	Vietnam
+Voix	Voice
+Vue du spectre	Spectrum view
+WWV · horloge parlante	WWV · speaking clock
+WWV · signal horaire	WWV · time signal
+WWV · signal horaire (USA)	WWV · time signal (USA)
+Waterfall reçu	Waterfall received
+Webradio	Web radio
+Webradios	Web radios
+Wi-Fi ESP-Hosted, réception en PSRAM	Wi-Fi ESP-Hosted, receive in PSRAM
+WiFi coupé # s	WiFi off # s
+WiFi et portail web	WiFi and web portal
+WiFi oublié	WiFi forgotten
+WiFi oublié : redémarrage en point d'accès	WiFi forgotten: restarting as access point
+WiFi pas connecté	WiFi not connected
+Zambie	Zambia
+Zones actives	Active zones
+allocations ratées	failed allocations
+analyse du son en cours…	analysing audio…
+ancienne liste gardée	old list kept
+appel général (CQ)	general call (CQ)
+appel, près des côtes	calling, near the coast
+près des côtes	near the coast
+appui long pour en retirer	long press to remove one
+appui long pour y mettre la station écoutée	long press to store the current station
+arrêt	stop
+arrêter	stop
+attente du récepteur…	waiting for the receiver…
+aucun récepteur libre	no free receiver
+aucun réglage automatique	no automatic setting
+autre récepteur	other receiver
+bande basse	lower sideband
+bande basse (gêne en haut)	lower sideband (interference above)
+bande en cours seulement	current band only
+bande haute	upper sideband
+bande haute (gêne en bas)	upper sideband (interference below)
+bande passante	bandwidth
+bande…	band…
+bilan impossible	report unavailable
+calé sur la note	locked on the tone
+canal #	channel #
+canal # : routiers	channel #: truckers
+canal ouvert	channel open
+carte SD	SD card
+carte SD (monde)	SD card (world)
+carte météo FAX	weather chart FAX
+centré	centred
+chargement…	loading…
+chinois, infos	Chinese, news
+choisis d'abord une autre bande à gauche	first choose another band on the left
+choisis un récepteur	choose a receiver
+connecte-toi à un récepteur VHF/UHF	connect to a VHF/UHF receiver
+connecte-toi à un récepteur VHF/UHF (Récepteurs)	connect to a VHF/UHF receiver (Receivers)
+connexion sans l'ajouter	connecting without adding it
+connexion…	connecting…
+contrôle Shanwick	Shanwick control
+crépuscule	dusk
+dans # h #	in # h #
+de # à # dBm (écart # dB)	# to # dBm (spread # dB)
+doigt qui glisse	sliding finger
+déconnecté	disconnected
+démarrage…	starting…
+démodulation par la carte	demodulation by the board
+déplacer la carte	move the map
+détresse et appel	distress and calling
+en attente	waiting
+en attente d'un signal morse…	waiting for a Morse signal…
+en attente de l'heure Internet	waiting for Internet time
+en boucle	looping
+en boucle · # km	looping · # km
+en écoute	listening
+entre pilotes	pilot to pilot
+enveloppe (signal faible)	envelope (weak signal)
+essaie Meilleur	try Best
+essaie un autre récepteur	try another receiver
+faible puissance	low power
+favori · # s au plus · touche l'écran pour rester	favourite · # s at most · tap the screen to stay
+fermée	closed
+fermée la nuit	closed at night
+fermée le jour	closed by day
+filtre # Hz	filter # Hz
+filtre adapté au mode (voix, musique, CW)	filter suited to the mode (voice, music, CW)
+filtre, parasites, synchro et bande la moins gênée réglés seuls	filter, blanker, sync and cleanest sideband set automatically
+filtre, parasites, synchro, bande	filter, blanker, sync, sideband
+filtres audio coupés	audio filters off
+format inconnu	unknown format
+fréquence	frequency
+fréquence internationale	international frequency
+garde DMA	DMA guard
+graves gardés	bass kept
+grands tableaux en PSRAM	large arrays in PSRAM
+heure UTC à la voix, top chaque seconde	UTC time by voice, tick every second
+horaires #	schedule #
+horloge (Allemagne)	clock (Germany)
+horloge (Royaume-Uni)	clock (United Kingdom)
+horloge parlante	speaking clock
+hors antenne	off air
+hors antenne, reprise dans # h #	off air, back in # h #
+hors bande	out of band
+hors ligne	offline
+il y a # min	# min ago
+infos en anglais (même fréquence que Channel #)	English news (same frequency as Channel #)
+l'aviation	aviation
+la marine	maritime
+la mesure commence…	measurement starting…
+le KiwiSDR fait tout, aucun réglage automatique	the KiwiSDR does everything, no automatic setting
+le jour, ou la nuit vers l'Europe	by day, or at night towards Europe
+le serveur n'envoie pas d'IQ	the server sends no IQ
+le signal fluctue	the signal fluctuates
+le son continue	audio continues
+le son continue · Arrêter garde ce qui est mesuré	audio continues · Stop keeps what was measured
+liaison coupée, reprise attendue	link cut, resume expected
+liaison perdue	link lost
+liste intégrée	built-in list
+liste vide	empty list
+longue distance	long distance
+lors des passages	during passes
+ma position (pas de récepteur)	my position (no receiver)
+mesure #/#	measurement #/#
+mesure en attente	measurement pending
+mesure impossible	cannot measure
+mesure…	measuring…
+morse et numérique	Morse and digital
+musique du monde	world music
+musique du monde · faible puissance	world music · low power
+musique pop, un peu de français	pop music, some French
+musique, infos	music, news
+musique, émissions variées	music, various programmes
+mémoire DMA basse	low DMA memory
+mémoire DMA juste, en attente	DMA memory tight, waiting
+météo aviation	aviation weather
+météo marine RTTY	marine weather RTTY
+même bouton	same button
+même bouton : plus vite	same button: faster
+ne capte pas	no coverage
+nouvel essai quand même	retrying anyway
+nouvelle connexion…	new connection…
+numérique, pas de voix	digital, no voice
+occupé	busy
+orage magnétique	geomagnetic storm
+ou touche "Ici" pour voir toute la liste	or tap "Here" to see the whole list
+ouvertures surtout l'été	openings mostly in summer
+ouvre Récepteurs	open Receivers
+ouvre Serveurs	open Servers
+ouvre cette adresse sur ton téléphone	open this address on your phone
+où chercher	where to search
+page web	web page
+par Internet	from the Internet
+par les serveurs FM-DX	through FM-DX servers
+par moments	at times
+pas d'écoute KiwiSDR	not listening to a KiwiSDR
+pas de récepteur	no receiver
+pas de réponse	no answer
+pas de waterfall (réservé # à #)	no waterfall (reserved # to #)
+pas suivant	next step
+passerelle à passerelle	bridge to bridge
+pincement OK	pinch OK
+plus grand bloc	largest block
+plus vite	faster
+plutôt la nuit	mostly at night
+ports de plaisance	marinas
+ports, sécurité	ports, safety
+portugais, musique	Portuguese, music
+portugais, musique brésilienne	Portuguese, Brazilian music
+portugais, religieux	Portuguese, religious
+pose # doigts pour tester	place # fingers to test
+programmes variés	various programmes
+programmes variés, vers l'Europe	various programmes, towards Europe
+quelques stations	a few stations
+radioamateurs # m	amateur radio # m
+rare la nuit	rare at night
+receiverbook.de, quelques secondes	receiverbook.de, a few seconds
+recherche d'un récepteur proche…	searching for a nearby receiver…
+recherche par nom	search by name
+redirection n°#	redirect no. #
+redémarrage en point d'accès	restarting as access point
+relais et appels	repeaters and calling
+relais, le soir surtout	repeaters, mostly in the evening
+reprise dans # s	resuming in # s
+reprise dans # h #	back in # h #
+reserve revenue	buffer restored
+reserve revenue : waterfall normal	buffer restored: normal waterfall
+rien reçu	nothing received
+rien à scanner	nothing to scan
+règle le filtre	set the filter
+règle le son	set the volume
+récepteur courant	current receiver
+récepteur proche	nearby receiver
+réessaie	try again
+réessaie dans un instant	try again in a moment
+réessaie plus tard	try again later
+régional	regional
+réglage non enregistré	setting not saved
+réglée à la main	set by hand
+réseau trop lent (son coupé)	network too slow (audio cut)
+réserve # s	buffer # s
+servers.fmdx.org, quelques secondes	servers.fmdx.org, a few seconds
+si rien ne s'entend	if nothing is heard
+signal faible	weak signal
+signal faible : réduction de bruit	weak signal: noise reduction
+signal horaire	time signal
+signal horaire (USA)	time signal (USA)
+signal propre	clean signal
+signal reçu	signal received
+signal stable	steady signal
+site injoignable	site unreachable
+son du récepteur tel quel	receiver audio as is
+son démodulé	demodulated audio
+son compressé	compressed audio
+station spatiale (passages)	space station (passes)
+stations fixes	fixed stations
+stations lointaines	distant stations
+stations proches	nearby stations
+stéréo	stereo
+sur un KiwiSDR seulement	KiwiSDR only
+synchro (Réglages)	sync (Settings)
+synchro : le signal fluctue	sync: the signal fluctuates
+synchro accrochée	sync locked
+sûres, # h/#	reliable, # h/#
+top chaque seconde	tick every second
+touche l'écran pour arrêter	tap the screen to stop
+touche l'écran pour rester	tap the screen to stay
+touche l'étoile d'une station	tap a station's star
+touche l'étoile sur l'écran Radio	tap the star on the Radio screen
+touche la ligne bleue pour t'y connecter	tap the blue line to connect
+touche une station	tap a station
+toucher : arrêt	tap: stop
+toucher : arrêter	tap: stop
+tourne : choisir · appui : valider	turn: choose · press: confirm
+tourne pour accorder	turn to tune
+tourne pour le filtre	turn for the filter
+tourne pour le son	turn for the volume
+toute la bande	whole band
+triés par distance	sorted by distance
+très actif	very active
+très courte distance	very short range
+très rapide	very fast
+tu restes sur cette station	you stay on this station
+télécommandes, bips	remote controls, beeps
+vitesse #/#	speed #/#
+voix + réduction de bruit faite par la carte	voice + noise reduction by the board
+vérifie la carte	check the card
+vérifie qu'elle est en FAT#	check it is FAT#
+waterfall disponible	waterfall available
+waterfall normal	normal waterfall
+waterfall ralenti	waterfall slowed
+waterfall ralenti, son compressé	waterfall slowed, audio compressed
+· bande basse	· lower sideband
+· bande haute	· upper sideband
+· crépuscule	· dusk
+· dans # h #	· in # h #
+· en écoute	· listening
+· jour	· day
+· loin : récepteur proche	· far: nearby receiver
+· nuit	· night
+· sommet	· peak
+· son démodulé	· demodulated audio
+· à l'antenne	· on air
+À charger	To load
+À configurer	To set up
+Échec	Failed
+Échec : ancienne liste gardée	Failed: old list kept
+Échec de la mise à jour (ancienne liste gardée)	Update failed (old list kept)
+Échec de la sauvegarde (carte SD ?)	Backup failed (SD card?)
+Échec du formatage	Format failed
+Échec du formatage : vérifie la carte	Format failed: check the card
+Échec du téléchargement	Download failed
+Écosse	Scotland
+Écoute	Listen
+Écoute d'abord une station FM	Listen to an FM station first
+Écouter	Listen
+Écran	Screen
+Écran tactile	Touch screen
+Égypte	Egypt
+Émirats	Emirates
+Équateur	Ecuador
+Érythrée	Eritrea
+Étalonner l'écran	Calibrate screen
+État	Status
+États-Unis	United States
+Éthiopie	Ethiopia
+à faire	to do
+à l'antenne	on air
+à revoir fin mars	to review end of March
+échec	failed
+écoute	listening
+écoute d'abord une station FM	listen to an FM station first
+écoute seule	listen only
+écouter (récepteur proche si besoin)	listen (nearby receiver if needed)
+écran	screen
+‹ Retour	‹ Back
+▲ # plus récents	▲ # newer
+Accord fin : AM	Fine tuning: AM
+Accord fin : CW calé sur la note	Fine tuning: CW locked on the tone
+Accord fin : CW (pas de note nette)	Fine tuning: CW (no clear tone)
+Accord fin : filtre # Hz	Fine tuning: filter # Hz
+Accord fin : filtre #	Fine tuning: filter #
+Nouveau	New
+Pause #	Pause #
+Mesure #/#	Measurement #/#
+# trou du son	# audio dropout
+# trous du son	# audio dropouts
+Rester	Stay
+MAJ	SHIFT
+maj	shift
+Meilleur pour #	Best for #
+actuel	current
+connexion	connecting
+Quoi écouter  ›	What to hear  ›
+Meilleur récepteur  ›	Best receiver  ›
+Carte du monde  ›	World map  ›
+Clavier  ›	Keyboard  ›
+Changer  ›	Change  ›
+Aller sur FT#  ›	Go to FT#  ›
+Canaux VHF ›	VHF channels ›
+Langue	Language
+Volume	Volume
+Mode	Mode
+Plus	More
+Mono	Mono
+Radio	Radio
+Stations	Stations
+Signal	Signal
+Squelch	Squelch
+Zones	Zones
+Info	Info
+Test	Test
+Palette	Palette
+Menu	Menu
+Toucher une ligne	Tap a line
+# Hz par point	# Hz per point
+# o	# B
+# o libres	# B free
+# o (démarrage)	# B (start-up)
+# o (remise à zéro)	# B (reset)
+le plus bas # o	lowest # B
+bloc de # o	block of # B
+# Go libres sur # Go	# GB free of # GB
+# h/#	#/#
+Favori #	Favourite #
+Pas # Hz	Step # Hz
+BP # kHz	BW # kHz
+S/B # dB	SNR # dB
+PO	MW
+GO	LW
+Radio FM	FM radio
+Stations AM	AM stations
+actif	active
+aucun	none
+aucune	none
+ambre = seuil	amber = threshold
+barres = libre	bars = free
+trait blanc = bloc	white line = block
+bateau-bateau	ship to ship
+boucle magnétique	magnetic loop
+oui	yes
+non	no
+plein	full
+plaisance	pleasure boats
+réception en PSRAM	reception in PSRAM
+secours #	fallback #
+échecs #	failures #
+sécurité	safety
+toucher une raie = s'y caler	touch a line to tune to it
+Bavière	Bavaria
+Virginie	Virginia
+Jura suisse	Swiss Jura
+Cornouailles	Cornwall
+Oui	Yes
+Non	No
+SERVEURS & SOURCES	SERVERS & SOURCES
+PAGE WEB	WEB PAGE
+SERVEUR FM	FM SERVER
+STATIONS FM	FM STATIONS
+SERVEURS	SERVERS
+Signal WiFi	WiFi signal
+Exploration	Explore
+#–# MHz	#–# MHz
+VHF / UHF	VHF / UHF
+> # MHz	> # MHz
+AM sûres	Safe AM
+# à l'antenne	# on air
+carte	map
+carte · #	map · #
+Décodeur	Decoder
+Décodeur allumé	Decoder on
+texte sur l'écran d'écoute	text on the listening screen
+Décodeur arrêté	Decoder stopped
+pas de décodage	no decoding
+morse	Morse
+télétype	teletype
+images météo	weather charts
+messages # s	messages # s
+Grand écran ›	Full screen ›
+mode Classique	Classic mode
+Mode Classique	Classic mode
+étoile de l'écran Radio	star on the Radio screen
+Tous ›	All ›
+Toutes ›	All ›
+liste	list
+liste complète	full list
+# kHz	# kHz
+#,# kHz	#,# kHz
+bonne	good
+faible	weak
+rien	nothing
+pas de mesure	not measured
+En écoute :	Listening:
+Rien en écoute	Nothing playing
+touche une bulle	tap a bubble
+# touchers	# taps
+ouvrir ou choisir	open or select
+écouter	listen
+# doigts posés sur une bulle	# fingers on a bubble
+ses infos	its details
+‹ ou Classique	‹ or Classic
+revenir	go back
+Mesure de la bande…	Measuring the band…
+# dB au-dessus du bruit	# dB above noise
+Pas de mesure (hors de la vue du waterfall)	Not measured (outside the waterfall view)
+Pas de récepteur connecté	No receiver connected
+Récepteur	Receiver
+#/# places	#/# slots
+Bande passante # Hz	Bandwidth # Hz
+Bande passante # kHz	Bandwidth # kHz
+Bande passante #,# kHz	Bandwidth #,# kHz
+Plus de réglages ›	More settings ›
+Glisse sur le waterfall pour accorder	Swipe the waterfall to tune
+bord droit	right edge
+volume	volume
+en attente d'une image	waiting for an image
+image en cours	image in progress
+voir le mode Classique	see Classic mode
+messages toutes les # s	messages every # s
+Radio FM : mode Classique	FM radio: Classic mode
+calme	quiet
+moyen	moderate
+continu	continuous
+radiodiffusion	broadcast
+radioamateurs	amateur radio
+taille = auditeurs	size = listeners
+anneau = actif et places libres	ring = active with free slots
+# doigts	# fingers
+Accueil	Welcome
+Ecoute	Listening
+Afficher au démarrage	Show at startup
+Ajout aux favoris dès que l'écoute commence	Added to favourites as soon as listening starts
+Annuler	Cancel
+Appui long	Long press
+appui long	long press
+Appui long sur la touche effacer	Long press on the delete key
+tout effacer	clear all
+OK pour valider	OK to confirm
+Touche le nom pour placer le curseur	Tap the name to place the cursor
+flèches pour le déplacer	arrows to move it
+Aucune écoute	Nothing listened yet
+Carte des récepteurs	Receiver map
+et mind map des stations	and station mind map
+Client KiwiSDR autonome	Standalone KiwiSDR client
+Démarrer	Start
+Glisser à gauche	Swipe left
+glisse à droite	swipe right
+les bulles	the bubbles
+entrer	enter
+à droite	right
+infos	info
+favori	favourite
+Ouvrir	Open
+ouvrir	open
+Revenir aux réglages d'origine ?	Restore the default settings?
+Réglages d'origine	Default settings
+Réglages d'origine : redémarrage	Default settings: restarting
+redémarrage	restarting
+Récents	Recent
+Se souvenir de mes réglages	Remember my settings
+Surprise	Surprise
+au hasard	at random
+la bande la plus active en ce moment	the busiest band right now
+rien à l'antenne pour l'instant	nothing on air right now
+une station sûre à l'antenne	a reliable station on air
+pas encore	not yet
+pour l'ajouter aux favoris	to add it to favourites
+sur une station	on a station
+Wi-Fi	Wi-Fi
+favoris et récepteurs sont gardés.	favourites and receivers are kept.
+filtres	filters
+scan	scan
+écrans…	screens…
+reviennent comme au premier jour.	go back to how they were on day one.
+Oui, remettre	Yes, restore
+remettre	restore
+spectre et waterfall,	spectrum, waterfall,
+menus comme d'habitude	the usual menus
+Écran d'accueil	Welcome screen
+Kiwi	Kiwi
+OWRX	OWRX

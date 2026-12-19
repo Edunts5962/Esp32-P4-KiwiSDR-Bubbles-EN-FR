@@ -1,0 +1,2 @@
+# Optional: offline translation (Argos Translate). Heavier, lower quality than Google.
+argostranslate>=1.9

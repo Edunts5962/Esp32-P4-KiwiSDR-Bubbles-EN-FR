@@ -1,0 +1,6 @@
+# KiwiTraducteur - Python libraries (Python 3.9 to 3.12 advised, 64-bit)
+faster-whisper>=1.0.0     # Whisper speech recognition (+ Silero voice detection, included)
+numpy>=1.24               # sound processing
+requests>=2.28            # talking to the board
+deep-translator>=1.11     # Google translation (Internet, no key)
+# tkinter: shipped with Python on Windows (window)
